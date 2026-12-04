@@ -4,7 +4,6 @@ __pycache__/
 baseline*.json
 baseline_old.json
 demo_outputs/
-shots/
 fontlens-article.html
 make_shots_fontlens.py
 make_cover_fontlens.py
